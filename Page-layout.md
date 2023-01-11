@@ -22,7 +22,7 @@ Modifications of the page can take the following forms:
 1. adding a brand new page after a split - 1 write of the whole page
 
 ## Possible optimisations
-1. we can buffer added keys, and flush them in one write as the most likely will take consecutive offsets
+1. we can buffer added keys, and flush them in one write as they most likely will take consecutive offsets
 
 ## Other must haves 
 
