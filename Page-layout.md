@@ -24,6 +24,6 @@ Modifications of the page can take the following forms:
 ## Possible optimisations
 1. we can buffer added keys, and flush them in one write as they most likely will take consecutive offsets
 
-## Other must haves 
+## Other
 
 In the first implementation we won't have overflow pages which limits the key/value pair size, so it can be guaranteed that page will always have place for maximum of K keys, which is defined by b+tree configuration. This limit should be eliminated.
